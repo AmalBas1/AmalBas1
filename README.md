@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-<img src="./assets/terminal.svg" width="98%" alt="ENAA · Web development. Learning Spring Security, integration testing and Docker.">
+<img src="./assets/terminal.svg" width="98%" alt="ENAA · Web development. API design and integration testing.">
 </div>
 
 <div align="center">
@@ -42,6 +42,8 @@
 </div>
 
 <div align="center">
+<img src="./assets/skyline.svg" width="98%" alt="Contribution levels by day"><br>
+<img src="./assets/languages.svg" width="98%" alt="Languages in featured projects"><br>
 <img src="./assets/snake.svg" width="98%" alt="Contribution snake"></div>
 
 <div align="center">
