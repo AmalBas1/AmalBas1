@@ -1,16 +1,54 @@
-## Hi there 👋
+<div align="center">
+<img src="./assets/ab.gif" width="38%" alt="Amal Basbas · Full Stack Developer"><img src="./assets/intro.svg" width="60%" alt="Web development at ENAA, Beni Mellal, Morocco. Spring Boot APIs and React interfaces.">
+</div>
 
-<!--
-**AmalBas1/AmalBas1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+<img src="./assets/terminal.svg" width="98%" alt="ENAA · Web development. Learning Spring Security, integration testing and Docker.">
+</div>
 
-Here are some ideas to get you started:
+<div align="center">
+<img src="./assets/stack.svg" width="98%" alt="Java · Spring Boot · Spring Security · React · JavaScript · Tailwind CSS · MySQL · Docker · Git · Postman">
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+<img src="./assets/flow.svg" width="98%" alt="Example booking flow from React through Spring Security and Spring Boot to MySQL.">
+</div>
+
+<div align="center">
+<img src="./assets/lab.svg" width="98%" alt="Learning about concurrent requests and integration tests.">
+</div>
+
+<div align="center">
+<img src="./assets/work.svg" width="98%" alt="Selected projects">
+</div>
+
+<div align="center">
+<a href="https://github.com/AmalBas1/clinique-pro-front"><img src="./assets/0.svg" width="49%" alt="CliniquePro — Appointments and clinic access roles"></a><a href="https://github.com/AmalBas1/logitrack-frontend"><img src="./assets/1.svg" width="49%" alt="LogiTrack — Fleet and logistics management"></a><br>
+<a href="https://github.com/AmalBas1/clinique-pro-front"><img src="./assets/0-0.svg" width="24%" alt="CliniquePro Frontend"></a><a href="https://github.com/AmalBas1/clinique-pro"><img src="./assets/0-1.svg" width="24%" alt="CliniquePro Backend"></a><a href="https://github.com/AmalBas1/logitrack-frontend"><img src="./assets/1-0.svg" width="24%" alt="LogiTrack Frontend"></a><a href="https://github.com/AmalBas1/LogiTrack"><img src="./assets/1-1.svg" width="24%" alt="LogiTrack Backend"></a>
+</div>
+
+<div align="center">
+<a href="https://github.com/AmalBas1/healthcare_frontend"><img src="./assets/2.svg" width="49%" alt="HealthCare — Patient records and medical visits"></a><a href="https://github.com/AmalBas1/Parking_intelligent"><img src="./assets/3.svg" width="49%" alt="Parking Intelligent — Parking spaces · JavaScript"></a><br>
+<a href="https://github.com/AmalBas1/healthcare_frontend"><img src="./assets/2-0.svg" width="24%" alt="HealthCare Frontend"></a><a href="https://github.com/AmalBas1/HealthCare-"><img src="./assets/2-1.svg" width="24%" alt="HealthCare Backend"></a><a href="https://github.com/AmalBas1/Parking_intelligent"><img src="./assets/3-0.svg" width="49%" alt="Parking Intelligent Frontend"></a>
+</div>
+
+<div align="center">
+<a href="https://github.com/AmalBas1/School_management"><img src="./assets/4.svg" width="49%" alt="School Management — School administration · JavaScript"></a><a href="https://github.com/AmalBas1/weather-app"><img src="./assets/5.svg" width="49%" alt="Weather App — Weather by city · JavaScript"></a><br>
+<a href="https://github.com/AmalBas1/School_management"><img src="./assets/4-0.svg" width="49%" alt="School Management Frontend"></a><a href="https://github.com/AmalBas1/weather-app"><img src="./assets/5-0.svg" width="49%" alt="Weather App Frontend"></a>
+</div>
+
+<div align="center">
+<img src="./assets/activity.svg" width="98%" alt="AmalBas1 · GitHub activity">
+</div>
+
+<div align="center">
+<img src="./assets/contact.svg" width="98%" alt="Contact Amal Basbas">
+</div>
+
+<div align="center">
+<a href="https://github.com/AmalBas1"><img src="./assets/connect0.svg" width="32%" alt="GitHub"></a><a href="https://www.linkedin.com/in/amal-bas/"><img src="./assets/connect1.svg" width="32%" alt="LinkedIn"></a><a href="mailto:amalbasbas55@gmail.com"><img src="./assets/connect2.svg" width="32%" alt="Email"></a>
+</div>
+
+<div align="center">
+<img src="./assets/waves.svg" width="98%" alt="">
+</div>
