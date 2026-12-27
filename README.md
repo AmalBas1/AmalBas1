@@ -42,7 +42,7 @@
 </div>
 
 <div align="center">
-<img src="./assets/contact.svg" width="98%" alt="Contact Amal Basbas">
+<img src="./assets/snake.svg" width="98%" alt="Contribution snake"><br>\n<img src="./assets/contact.svg" width="98%" alt="Contact Amal Basbas">
 </div>
 
 <div align="center">
