@@ -27,7 +27,3 @@ if __name__=='__main__':
  data=gh('graphql','-f','query='+query)['data']['user']['contributionsCollection']
  stars=sum(r['stargazers_count'] for page in gh('--paginate','--slurp','users/AmalBas1/repos?type=owner&per_page=100') for r in page if not r['fork'])
  Path('assets/activity.svg').write_text(render(data,stars))
- p=Path('README.md')
- s=p.read_text()
- if 'snake.svg' not in s:
-  p.write_text(s.replace('<img src="./assets/contact.svg"', '<img src="./assets/snake.svg" width="98%" alt="Contribution snake"><br>\\n<img src="./assets/contact.svg"'))
